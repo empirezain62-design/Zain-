@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="datastore/" />
+        <exclude domain="database" path="zs_nexus_ai.db" />
+        <exclude domain="database" path="zs_nexus_ai.db-wal" />
+        <exclude domain="database" path="zs_nexus_ai.db-shm" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="datastore/" />
+        <exclude domain="database" path="zs_nexus_ai.db" />
+        <exclude domain="database" path="zs_nexus_ai.db-wal" />
+        <exclude domain="database" path="zs_nexus_ai.db-shm" />
+    </device-transfer>
+</data-extraction-rules>

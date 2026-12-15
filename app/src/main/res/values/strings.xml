@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">ZS Nexus AI</string>
+    <string name="brand_title">ZS NEXUS AI</string>
+    <string name="brand_tagline">A Smart Mind by ZS Empire</string>
+    <string name="brand_parent">ZS EMPIRE</string>
+    <string name="brand_footer">Crafted by ZS EMPIRE</string>
+    <string name="cd_open_drawer">Open conversations menu</string>
+    <string name="cd_new_chat">Start new conversation</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_attach_image">Attach image from gallery</string>
+    <string name="cd_remove_image">Remove attached image</string>
+    <string name="cd_voice_input">Voice input</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_copy_message">Copy response</string>
+    <string name="cd_speak_message">Read response aloud</string>
+    <string name="cd_stop_speaking">Stop reading aloud</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_zs_emblem">ZS Nexus AI royal gold emblem</string>
+</resources>

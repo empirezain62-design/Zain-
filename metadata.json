@@ -1,0 +1,6 @@
+{
+  "name": "ZS Nexus AI",
+  "description": "A Smart Mind by ZS Empire — luxurious Obsidian & Royal Gold AI assistant with Groq API, Urdu & English voice support, vision analysis, and local Room chat history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
